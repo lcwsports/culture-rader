@@ -1,0 +1,197 @@
+[
+  {
+    "date": "2026-12-16",
+    "mode": "기존 기사 모음 · 출처 및 최신성 재검증 필요",
+    "items": [
+      {
+        "category": "먹거리",
+        "title": "머랭롤",
+        "description": "12월 16일 한국일보 보도. 크림과 과일을 구운 머랭으로 감싼 디저트. 바삭한 소리와 단면이 숏폼에서 주목받고 백화점 팝업으로 확산됐다. 한 조각 8천~1만3천 원.",
+        "url": "https://www.hankookilbo.com/news/article/A2026121215360005992",
+        "talk": "먹어봤어?"
+      },
+      {
+        "category": "굿즈",
+        "title": "박물관 뮷즈",
+        "description": "12월 11일 아리랑뉴스 연말 결산. 전통 유물을 현대적인 생활 소품으로 재해석한다. 12월 초까지 매출 442억 원으로 보도됐다.",
+        "url": "https://www.youtube.com/watch?v=z2tq5HsHVqc",
+        "talk": "박물관 굿즈 중 갖고 싶은 거 있어?"
+      },
+      {
+        "category": "취미",
+        "title": "모닝 레이브",
+        "description": "12월 11일 아리랑뉴스 연말 결산. 술 대신 커피와 춤으로 아침에 즐기는 모임. 건강과 사교를 결합한 올해의 문화 사례다.",
+        "url": "https://www.youtube.com/watch?v=z2tq5HsHVqc",
+        "talk": "아침에 커피 마시면서 춤추는 모임 어때?"
+      },
+      {
+        "category": "뷰티",
+        "title": "웰니스",
+        "description": "12월 11일 아리랑뉴스 보도. 1~10월 웰니스 SNS 언급량이 전년 대비 67% 증가했다는 KT 나스미디어 자료를 인용했다. 괄사, 체형 분석, 사우나 등 자기관리 문화와 연결된다.",
+        "url": "https://www.youtube.com/watch?v=z2tq5HsHVqc",
+        "talk": "요즘 자기관리 뭐 해?"
+      },
+      {
+        "category": "핫플",
+        "title": "겨울 빛 축제",
+        "description": "12월 15일 더위클리 일정 기준 서울빛초롱축제는 11일 시작, 서울라이트 DDP는 17일 시작 예정. 야간 조명과 사진을 즐기는 연말 나들이 소재.",
+        "url": "https://www.thewklyn.com/",
+        "talk": "연말에 빛 축제 보러 갈까?"
+      },
+      {
+        "category": "데이트",
+        "title": "서울광장 스케이트",
+        "description": "12월 15일 더위클리 일정 기준 18일 개장 예정. 겨울 야외 활동과 데이트 소재이며 실제 운영 여부는 방문 전 확인 필요.",
+        "url": "https://www.thewklyn.com/",
+        "talk": "스케이트 탈 줄 알아?"
+      },
+      {
+        "category": "패션",
+        "title": "아쿠아 스플래시",
+        "description": "12월 11일 더위클리 색상 트렌드 소개. 물빛 계열 색상에 관한 디자인 업계 소재이며 국내 20대 구매 유행으로 확인된 것은 아니다.",
+        "url": "https://www.thewklyn.com/trend/?category=6u1Xg6e567",
+        "talk": "물빛 계열 옷 좋아해?"
+      },
+      {
+        "category": "일상",
+        "title": "어드벤트 캘린더",
+        "description": "12월 1일 더위클리 소개 및 11월 25일 테크M 보도. 날짜별 칸을 열며 선물이나 간식을 즐기는 연말 문화. 해태제과는 지난해 3천 개 한정 물량이 10분 만에 판매됐다고 보도됐다.",
+        "url": "https://www.techm.kr/news/articleViewAmp.html?idxno=157769",
+        "talk": "하루 하나씩 여는 선물 상자 어때?"
+      },
+      {
+        "category": "음악",
+        "title": "숏폼으로 돌아오는 노래",
+        "description": "12월 11일 아리랑뉴스 결산. 리센느의 2024년 곡 LOVE ATTACK처럼 팬 콘텐츠를 통해 이전 곡이 다시 주목받는 현상.",
+        "url": "https://www.youtube.com/watch?v=z2tq5HsHVqc",
+        "talk": "릴스에서 발견한 노래 있어?"
+      },
+      {
+        "category": "굿즈",
+        "title": "공덕 키링",
+        "description": "목탁 소리가 나는 키캡 소품. 10월 1일 연합뉴스 보도에서 6천 개 당일 완판 확인. 12월 현재 재고 및 인기 규모는 미확인.",
+        "url": "https://www.yna.co.kr/view/AKR20260930123600505",
+        "talk": "공덕 키링 알아?"
+      },
+      {
+        "category": "문화",
+        "title": "힙불교·불교코어",
+        "description": "불교를 명상, 소품, 사찰 체험으로 즐기는 흐름. 2026년 불교박람회 약 25만 방문, 2030 비중 73%라는 사무국 자료를 연합뉴스가 10월 보도.",
+        "url": "https://www.yna.co.kr/view/AKR20260930123600505",
+        "talk": "절에서 쉬어 본 적 있어?"
+      },
+      {
+        "category": "핫플",
+        "title": "사찰 나들이",
+        "description": "재물운과 마음의 안정을 바라는 젊은 방문객 사례가 10월 13일 보도됐다. 재물운 자체는 검증된 사실이 아니다.",
+        "url": "https://www.hankookilbo.com/news/article/A2026100516190004347",
+        "talk": "절에 놀러 가는 거 어때?"
+      },
+      {
+        "category": "SNS",
+        "title": "석가머니",
+        "description": "디지털 목탁과 염주 등 불교 콘텐츠를 즐기는 앱. 10월 1일 연합뉴스 소개.",
+        "url": "https://www.yna.co.kr/view/AKR20260930123600505",
+        "talk": "디지털 목탁 앱 들어봤어?"
+      },
+      {
+        "category": "취미",
+        "title": "템플스테이",
+        "description": "사찰에서 쉬거나 수행 문화를 경험하는 활동. 9월 15일 한경 보도에서 젊은층의 불교 관심과 연결해 소개.",
+        "url": "https://magazine.hankyung.com/business/amp/202609155847b",
+        "talk": "하루 휴대폰 없이 지내볼래?"
+      },
+      {
+        "category": "취미",
+        "title": "논나맥싱",
+        "description": "뜨개질, 베이킹처럼 느린 일상을 즐기는 해외 Z세대 문화. 9월 한경 소개. 국내 확산 규모 미확인.",
+        "url": "https://magazine.hankyung.com/business/amp/202609155847b",
+        "talk": "요즘 손으로 만드는 취미 있어?"
+      },
+      {
+        "category": "먹거리",
+        "title": "과일 찹쌀떡",
+        "description": "12월 16일 디저트레이더 민간 집계 최근 30일 검색 736,440회. 연령별 수치 아님.",
+        "url": "https://dessertradar.com/trend/2026-12",
+        "talk": "과일 찹쌀떡 먹어봤어?"
+      },
+      {
+        "category": "먹거리",
+        "title": "칸쵸 호빵",
+        "description": "12월 16일 디저트레이더 민간 집계 최근 30일 검색 263,250회. 연령별 수치 아님.",
+        "url": "https://dessertradar.com/trend/2026-12",
+        "talk": "칸쵸 호빵 먹어봤어?"
+      },
+      {
+        "category": "먹거리",
+        "title": "슈톨렌",
+        "description": "12월 16일 디저트레이더 민간 집계 최근 30일 검색 116,200회. 연령별 수치 아님.",
+        "url": "https://dessertradar.com/trend/2026-12",
+        "talk": "슈톨렌 먹어봤어?"
+      },
+      {
+        "category": "먹거리",
+        "title": "고디바 모찌",
+        "description": "12월 16일 디저트레이더 민간 집계 최근 30일 검색 95,400회. 연령별 수치 아님.",
+        "url": "https://dessertradar.com/trend/2026-12",
+        "talk": "고디바 모찌 먹어봤어?"
+      },
+      {
+        "category": "먹거리",
+        "title": "겹겹이 초코 찹쌀떡",
+        "description": "12월 16일 디저트레이더 민간 집계 최근 30일 검색 72,370회. 연령별 수치 아님.",
+        "url": "https://dessertradar.com/trend/2026-12",
+        "talk": "겹겹이 초코 찹쌀떡 먹어봤어?"
+      },
+      {
+        "category": "먹거리",
+        "title": "두쫀쿠",
+        "description": "12월 16일 디저트레이더 민간 집계 최근 30일 검색 59,940회. 연령별 수치 아님.",
+        "url": "https://dessertradar.com/trend/2026-12",
+        "talk": "두쫀쿠 먹어봤어?"
+      },
+      {
+        "category": "먹거리",
+        "title": "파블로바",
+        "description": "12월 16일 디저트레이더 민간 집계 최근 30일 검색 44,630회. 연령별 수치 아님.",
+        "url": "https://dessertradar.com/trend/2026-12",
+        "talk": "파블로바 먹어봤어?"
+      },
+      {
+        "category": "먹거리",
+        "title": "피자설기",
+        "description": "12월 16일 디저트레이더 민간 집계 최근 30일 검색 36,120회. 연령별 수치 아님.",
+        "url": "https://dessertradar.com/trend/2026-12",
+        "talk": "피자설기 먹어봤어?"
+      },
+      {
+        "category": "먹거리",
+        "title": "상하이 버터떡",
+        "description": "버터 풍미의 떡 디저트. 11월 26일 아시아경제가 올해 SNS 화제 사례로 소개. 현재 인기 규모 미확인.",
+        "url": "https://view.asiae.co.kr/article/2026112610155605952",
+        "talk": "상하이 버터떡 알아?"
+      },
+      {
+        "category": "먹거리",
+        "title": "우베",
+        "description": "보라색 얌을 활용한 디저트. 11월 26일 아시아경제가 올해 SNS 화제 사례로 소개. 현재 인기 규모 미확인.",
+        "url": "https://view.asiae.co.kr/article/2026112610155605952",
+        "talk": "우베 알아?"
+      },
+      {
+        "category": "먹거리",
+        "title": "양즈깐루",
+        "description": "망고와 자몽 등을 활용한 디저트. 11월 26일 아시아경제가 올해 SNS 화제 사례로 소개. 현재 인기 규모 미확인.",
+        "url": "https://view.asiae.co.kr/article/2026112610155605952",
+        "talk": "양즈깐루 알아?"
+      },
+      {
+        "category": "먹거리",
+        "title": "호박인절미",
+        "description": "호박을 활용한 인절미. 11월 26일 아시아경제가 올해 SNS 화제 사례로 소개. 현재 인기 규모 미확인.",
+        "url": "https://view.asiae.co.kr/article/2026112610155605952",
+        "talk": "호박인절미 알아?"
+      }
+    ]
+  }
+]
