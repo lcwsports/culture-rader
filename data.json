@@ -1,5 +1,74 @@
 [
   {
+    "date": "2026-12-17",
+    "mode": "웹 조사 기반 · 연령별 통계 한계 명시",
+    "items": [
+      {
+        "category": "먹거리",
+        "title": "딸기 시즌 신상",
+        "description": "12월 17일 신메뉴 집계에서 딸기 신상 41건, 11월 비교 7건. 겨울 제철 과일과 시즌 한정 메뉴가 선택지를 늘린다.",
+        "talk": "딸기 디저트 어디가 맛있어?",
+        "url": "https://shinmenu.com/trend/"
+      },
+      {
+        "category": "먹거리",
+        "title": "황치즈 디저트",
+        "description": "12월 17일 신메뉴 집계 황치즈 관련 신상 5건. 짭짤하고 달콤한 맛의 조합이 특징. 판매량은 미확인.",
+        "talk": "황치즈파야 초코파야?",
+        "url": "https://shinmenu.com/trend/"
+      },
+      {
+        "category": "패션",
+        "title": "듀프 소비",
+        "description": "12월 11일 한국경제 보도를 14일 뉴스클리핑에서 소개. 고가 제품의 분위기를 저렴한 대체품으로 즐기는 소비로, 발견과 공유가 재미 요소다.",
+        "talk": "요즘 가성비 좋은 옷 브랜드 있어?",
+        "url": "https://sisa-n.com/View.aspx?No=4356069"
+      },
+      {
+        "category": "뷰티",
+        "title": "두피 스키니피케이션",
+        "description": "12월 13일 뉴스1 보도. 피부처럼 두피를 관리하는 흐름. 올해 1~11월 두발용 제품 수출 42% 증가로 보도됐으나 국내 20대 구매율은 아니다.",
+        "talk": "두피도 피부처럼 관리해?",
+        "url": "https://www.news1.kr/industry/general-industry/6383797"
+      },
+      {
+        "category": "굿즈",
+        "title": "먼작귀 크리스마스",
+        "description": "먼작귀는 먼가 작고 귀여운 녀석의 줄임말. 롯데백화점 중동점 12월 11~25일 캐릭터 팝업 일정 확인. 시즌 굿즈와 캐릭터 수집이 매력이며 방문객 수 미확인.",
+        "talk": "치이카와 캐릭터 중 뭐 좋아해?",
+        "url": "https://www.dayforyou.com/getScheduleList"
+      },
+      {
+        "category": "일상",
+        "title": "취향형 홈파티",
+        "description": "12월 16일 브릿지경제 보도. 캐릭터 케이크와 장식, 간편식 등 집에서 연말을 즐기는 상품 기획 확대. 비용과 분위기를 직접 조절할 수 있다.",
+        "talk": "연말에 홈파티 해볼까?",
+        "url": "https://viva100.com/article/20261214501045"
+      },
+      {
+        "category": "취미",
+        "title": "뚱랑이 뜨개공방",
+        "description": "12월 16일 더위클리 일정에 22일 개장 예정 팝업으로 등재. 캐릭터와 손작업 취미를 결합한 탐색 소재. 실제 인기와 운영 세부사항 미확인.",
+        "talk": "뜨개질 해본 적 있어?",
+        "url": "https://www.thewklyn.com/"
+      },
+      {
+        "category": "연예",
+        "title": "하이브 응원봉 팝업",
+        "description": "12월 17일 조회한 데이포유 일정에 용산 하이브 사옥 1층 공식 응원봉 팝업 등재. 팬덤의 실물 굿즈 체험 소재이며 판매량 미확인.",
+        "talk": "콘서트 응원봉 갖고 있어?",
+        "url": "https://www.dayforyou.com/getScheduleList"
+      },
+      {
+        "category": "SNS",
+        "title": "이삭토스트 알바 영상",
+        "description": "12월 5일 다이어리포인트 보도에서 조리 영상 조회수 1000만회 돌파와 본사 포상 소개. 숙련된 일상 노동을 보는 재미가 화제 요소. 현재 조회수 미확인.",
+        "talk": "이삭토스트 알바 영상 봤어?",
+        "url": "https://www.diarypoint.com/news/articleList.html?sc_sub_section_code=S2N21&view_type=sm"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "mode": "기존 기사 모음 · 출처 및 최신성 재검증 필요",
     "items": [
